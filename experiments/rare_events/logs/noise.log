@@ -1,0 +1,4 @@
+  [relu d=10 b=4 eta=0.614914 lam=0 noise] N=262144 steps=100000 2.62e+10 chain-steps in 129.9s (2.42e+08/s)
+d10_b4 k=1.2 relu      th=1.200 fit2=1.216+-0.011 deep=1.256+-0.039 steps=2.6e+10 [132s]
+  [gelu d=10 b=4 eta=0.614914 lam=0 noise] N=262144 steps=100000 2.62e+10 chain-steps in 140.5s (2.24e+08/s)
+d10_b4 k=1.2 gelu      th=1.200 fit2=1.206+-0.012 deep=1.311+-0.058 steps=2.6e+10 [275s]

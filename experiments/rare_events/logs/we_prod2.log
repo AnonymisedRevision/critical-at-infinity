@@ -1,0 +1,44 @@
+relu_d10_b4_k1.2 seed=1 cached wall=86s chain-steps=2.00e+10 B=174 total=0s
+softplus_d10_b4_k1.2 seed=1 cached wall=178s chain-steps=2.00e+10 B=174 total=0s
+relu_d10_b4_k2.0 seed=1 cached wall=86s chain-steps=2.00e+10 B=174 total=0s
+softplus_d10_b4_k2.0 seed=1 cached wall=201s chain-steps=2.00e+10 B=174 total=0s
+relu_d50_b8_k1.2 seed=1 cached wall=249s chain-steps=5.31e+10 B=173 total=0s
+    gelu_d50_b8_k1.2 block 1/15 31s
+    gelu_d50_b8_k1.2 block 3/15 94s
+    gelu_d50_b8_k1.2 block 6/15 187s
+    gelu_d50_b8_k1.2 block 9/15 279s
+    gelu_d50_b8_k1.2 block 12/15 369s
+    gelu_d50_b8_k1.2 block 15/15 471s
+gelu_d50_b8_k1.2 seed=1 done wall=471s chain-steps=5.31e+10 B=173 total=472s
+    silu_d50_b8_k1.2 block 1/15 34s
+    silu_d50_b8_k1.2 block 3/15 105s
+    silu_d50_b8_k1.2 block 6/15 216s
+    silu_d50_b8_k1.2 block 9/15 332s
+    silu_d50_b8_k1.2 block 12/15 448s
+    silu_d50_b8_k1.2 block 15/15 551s
+silu_d50_b8_k1.2 seed=1 done wall=551s chain-steps=5.31e+10 B=173 total=1024s
+    softplus_d50_b8_k1.2 block 1/15 37s
+    softplus_d50_b8_k1.2 block 3/15 113s
+    softplus_d50_b8_k1.2 block 6/15 219s
+    softplus_d50_b8_k1.2 block 9/15 328s
+    softplus_d50_b8_k1.2 block 12/15 439s
+    softplus_d50_b8_k1.2 block 15/15 550s
+softplus_d50_b8_k1.2 seed=1 done wall=550s chain-steps=5.74e+10 B=187 total=1575s
+    leaky0.5_d50_b8_k1.2 block 1/14 8s
+    leaky0.5_d50_b8_k1.2 block 2/14 15s
+    leaky0.5_d50_b8_k1.2 block 4/14 31s
+    leaky0.5_d50_b8_k1.2 block 6/14 48s
+    leaky0.5_d50_b8_k1.2 block 8/14 64s
+    leaky0.5_d50_b8_k1.2 block 10/14 81s
+    leaky0.5_d50_b8_k1.2 block 12/14 98s
+    leaky0.5_d50_b8_k1.2 block 14/14 115s
+leaky0.5_d50_b8_k1.2 seed=1 done wall=115s chain-steps=1.45e+10 B=168 total=1691s
+    relu_d50_b8_k2.0 block 1/15 28s
+    relu_d50_b8_k2.0 block 3/15 89s
+    relu_d50_b8_k2.0 block 6/15 192s
+    relu_d50_b8_k2.0 block 9/15 295s
+    relu_d50_b8_k2.0 block 12/15 386s
+    relu_d50_b8_k2.0 block 15/15 475s
+relu_d50_b8_k2.0 seed=1 done wall=475s chain-steps=5.31e+10 B=173 total=2167s
+    gelu_d50_b8_k2.0 block 1/15 35s
+    gelu_d50_b8_k2.0 block 3/15 107s

@@ -1,0 +1,23 @@
+    relu_d50_b8_k1.2_noise block 1/15 2s
+    relu_d50_b8_k1.2_noise block 3/15 6s
+    relu_d50_b8_k1.2_noise block 6/15 12s
+    relu_d50_b8_k1.2_noise block 9/15 18s
+    relu_d50_b8_k1.2_noise block 12/15 24s
+    relu_d50_b8_k1.2_noise block 15/15 30s
+relu_d50_b8_k1.2_noise seed=1 done wall=30s chain-steps=2.87e+10 B=187 total=31s
+    softplus_d50_b8_k1.2_noise block 1/15 2s
+    softplus_d50_b8_k1.2_noise block 3/15 8s
+    softplus_d50_b8_k1.2_noise block 6/15 15s
+    softplus_d50_b8_k1.2_noise block 9/15 23s
+    softplus_d50_b8_k1.2_noise block 12/15 29s
+    softplus_d50_b8_k1.2_noise block 15/15 36s
+softplus_d50_b8_k1.2_noise seed=1 done wall=36s chain-steps=2.87e+10 B=187 total=68s
+    leaky0.5_d50_b8_k1.2_noise block 1/14 1s
+    leaky0.5_d50_b8_k1.2_noise block 2/14 1s
+    leaky0.5_d50_b8_k1.2_noise block 4/14 2s
+    leaky0.5_d50_b8_k1.2_noise block 6/14 3s
+    leaky0.5_d50_b8_k1.2_noise block 8/14 4s
+    leaky0.5_d50_b8_k1.2_noise block 10/14 5s
+    leaky0.5_d50_b8_k1.2_noise block 12/14 7s
+    leaky0.5_d50_b8_k1.2_noise block 14/14 8s
+leaky0.5_d50_b8_k1.2_noise seed=1 done wall=8s chain-steps=7.23e+09 B=168 total=77s

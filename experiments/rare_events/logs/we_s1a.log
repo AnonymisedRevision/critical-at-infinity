@@ -1,0 +1,16 @@
+    exact_affine_1_1.5 block 1/11 2s
+    exact_affine_1_1.5 block 2/11 5s
+    exact_affine_1_1.5 block 4/11 10s
+    exact_affine_1_1.5 block 6/11 15s
+    exact_affine_1_1.5 block 8/11 19s
+    exact_affine_1_1.5 block 10/11 24s
+exact_affine_1_1.5 seed=1 done wall=25s chain-steps=4.96e+09 B=110 total=26s
+    exact_affine_20_1.5 block 1/12 1s
+    exact_affine_20_1.5 block 2/12 2s
+    exact_affine_20_1.5 block 4/12 4s
+    exact_affine_20_1.5 block 6/12 7s
+    exact_affine_20_1.5 block 8/12 9s
+    exact_affine_20_1.5 block 10/12 13s
+    exact_affine_20_1.5 block 12/12 17s
+exact_affine_20_1.5 seed=1 done wall=17s chain-steps=4.92e+09 B=100 total=44s
+    exact_barrier_60_1.2 block 1/15 7s

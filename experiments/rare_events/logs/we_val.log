@@ -1,0 +1,84 @@
+    relu_d1_b1_eta0.8 block 1/12 2s
+    relu_d1_b1_eta0.8 block 2/12 4s
+    relu_d1_b1_eta0.8 block 4/12 9s
+    relu_d1_b1_eta0.8 block 6/12 13s
+    relu_d1_b1_eta0.8 block 8/12 17s
+    relu_d1_b1_eta0.8 block 10/12 22s
+    relu_d1_b1_eta0.8 block 12/12 26s
+relu_d1_b1_eta0.8 seed=1 done wall=26s chain-steps=4.52e+09 B=92 total=26s
+    relu_d1_b1_eta1 block 1/12 2s
+    relu_d1_b1_eta1 block 2/12 4s
+    relu_d1_b1_eta1 block 4/12 9s
+    relu_d1_b1_eta1 block 6/12 13s
+    relu_d1_b1_eta1 block 8/12 18s
+    relu_d1_b1_eta1 block 10/12 22s
+    relu_d1_b1_eta1 block 12/12 26s
+relu_d1_b1_eta1 seed=1 done wall=26s chain-steps=4.52e+09 B=92 total=53s
+    identity_d1_b1_eta0.8 block 1/12 2s
+    identity_d1_b1_eta0.8 block 2/12 4s
+    identity_d1_b1_eta0.8 block 4/12 9s
+    identity_d1_b1_eta0.8 block 6/12 13s
+    identity_d1_b1_eta0.8 block 8/12 18s
+    identity_d1_b1_eta0.8 block 10/12 22s
+    identity_d1_b1_eta0.8 block 12/12 27s
+identity_d1_b1_eta0.8 seed=1 done wall=27s chain-steps=4.52e+09 B=92 total=80s
+    relu_d10_b4_k1.2 block 1/14 6s
+    relu_d10_b4_k1.2 block 2/14 12s
+    relu_d10_b4_k1.2 block 4/14 25s
+    relu_d10_b4_k1.2 block 6/14 37s
+    relu_d10_b4_k1.2 block 8/14 49s
+    relu_d10_b4_k1.2 block 10/14 61s
+    relu_d10_b4_k1.2 block 12/14 74s
+    relu_d10_b4_k1.2 block 14/14 86s
+relu_d10_b4_k1.2 seed=1 done wall=86s chain-steps=2.00e+10 B=174 total=167s
+    relu_d10_b4_k2.0 block 1/14 6s
+    relu_d10_b4_k2.0 block 2/14 12s
+    relu_d10_b4_k2.0 block 4/14 24s
+    relu_d10_b4_k2.0 block 6/14 36s
+    relu_d10_b4_k2.0 block 8/14 48s
+    relu_d10_b4_k2.0 block 10/14 61s
+    relu_d10_b4_k2.0 block 12/14 73s
+    relu_d10_b4_k2.0 block 14/14 86s
+relu_d10_b4_k2.0 seed=1 done wall=86s chain-steps=2.00e+10 B=174 total=253s
+    relu_d1_b1_eta0.8 block 1/12 2s
+    relu_d1_b1_eta0.8 block 2/12 4s
+    relu_d1_b1_eta0.8 block 4/12 9s
+    relu_d1_b1_eta0.8 block 6/12 13s
+    relu_d1_b1_eta0.8 block 8/12 18s
+    relu_d1_b1_eta0.8 block 10/12 22s
+    relu_d1_b1_eta0.8 block 12/12 26s
+relu_d1_b1_eta0.8 seed=2 done wall=26s chain-steps=4.52e+09 B=92 total=279s
+    relu_d1_b1_eta1 block 1/12 2s
+    relu_d1_b1_eta1 block 2/12 4s
+    relu_d1_b1_eta1 block 4/12 8s
+    relu_d1_b1_eta1 block 6/12 13s
+    relu_d1_b1_eta1 block 8/12 17s
+    relu_d1_b1_eta1 block 10/12 21s
+    relu_d1_b1_eta1 block 12/12 26s
+relu_d1_b1_eta1 seed=2 done wall=26s chain-steps=4.52e+09 B=92 total=305s
+    identity_d1_b1_eta0.8 block 1/12 2s
+    identity_d1_b1_eta0.8 block 2/12 4s
+    identity_d1_b1_eta0.8 block 4/12 9s
+    identity_d1_b1_eta0.8 block 6/12 14s
+    identity_d1_b1_eta0.8 block 8/12 18s
+    identity_d1_b1_eta0.8 block 10/12 23s
+    identity_d1_b1_eta0.8 block 12/12 27s
+identity_d1_b1_eta0.8 seed=2 done wall=27s chain-steps=4.52e+09 B=92 total=332s
+    relu_d10_b4_k1.2 block 1/14 6s
+    relu_d10_b4_k1.2 block 2/14 14s
+    relu_d10_b4_k1.2 block 4/14 31s
+    relu_d10_b4_k1.2 block 6/14 46s
+    relu_d10_b4_k1.2 block 8/14 61s
+    relu_d10_b4_k1.2 block 10/14 80s
+    relu_d10_b4_k1.2 block 12/14 96s
+    relu_d10_b4_k1.2 block 14/14 117s
+relu_d10_b4_k1.2 seed=2 done wall=117s chain-steps=2.00e+10 B=174 total=449s
+    relu_d10_b4_k2.0 block 1/14 10s
+    relu_d10_b4_k2.0 block 2/14 19s
+    relu_d10_b4_k2.0 block 4/14 36s
+    relu_d10_b4_k2.0 block 6/14 52s
+    relu_d10_b4_k2.0 block 8/14 69s
+    relu_d10_b4_k2.0 block 10/14 86s
+    relu_d10_b4_k2.0 block 12/14 107s
+    relu_d10_b4_k2.0 block 14/14 130s
+relu_d10_b4_k2.0 seed=2 done wall=130s chain-steps=2.00e+10 B=174 total=579s

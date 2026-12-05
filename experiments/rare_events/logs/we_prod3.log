@@ -1,0 +1,43 @@
+relu_d10_b4_k1.2 seed=2 cached wall=117s chain-steps=2.00e+10 B=174 total=0s
+    softplus_d10_b4_k1.2 block 1/14 15s
+    softplus_d10_b4_k1.2 block 2/14 29s
+    softplus_d10_b4_k1.2 block 4/14 59s
+    softplus_d10_b4_k1.2 block 6/14 88s
+    softplus_d10_b4_k1.2 block 8/14 117s
+    softplus_d10_b4_k1.2 block 10/14 147s
+    softplus_d10_b4_k1.2 block 12/14 176s
+    softplus_d10_b4_k1.2 block 14/14 205s
+softplus_d10_b4_k1.2 seed=2 done wall=205s chain-steps=9.98e+09 B=174 total=206s
+relu_d10_b4_k2.0 seed=2 cached wall=130s chain-steps=2.00e+10 B=174 total=206s
+    softplus_d10_b4_k2.0 block 1/14 15s
+    softplus_d10_b4_k2.0 block 2/14 31s
+    softplus_d10_b4_k2.0 block 4/14 63s
+    softplus_d10_b4_k2.0 block 6/14 96s
+    softplus_d10_b4_k2.0 block 8/14 127s
+    softplus_d10_b4_k2.0 block 10/14 156s
+    softplus_d10_b4_k2.0 block 12/14 185s
+    softplus_d10_b4_k2.0 block 14/14 215s
+softplus_d10_b4_k2.0 seed=2 done wall=215s chain-steps=9.98e+09 B=174 total=421s
+    relu_d50_b8_k1.2 block 1/15 20s
+    relu_d50_b8_k1.2 block 3/15 62s
+    relu_d50_b8_k1.2 block 6/15 126s
+    relu_d50_b8_k1.2 block 9/15 190s
+    relu_d50_b8_k1.2 block 12/15 249s
+    relu_d50_b8_k1.2 block 15/15 311s
+relu_d50_b8_k1.2 seed=2 done wall=311s chain-steps=2.66e+10 B=173 total=734s
+    gelu_d50_b8_k1.2 block 1/15 26s
+    gelu_d50_b8_k1.2 block 3/15 78s
+    gelu_d50_b8_k1.2 block 6/15 156s
+    gelu_d50_b8_k1.2 block 9/15 236s
+    gelu_d50_b8_k1.2 block 12/15 315s
+    gelu_d50_b8_k1.2 block 15/15 395s
+gelu_d50_b8_k1.2 seed=2 done wall=395s chain-steps=2.66e+10 B=173 total=1130s
+    silu_d50_b8_k1.2 block 1/15 24s
+    silu_d50_b8_k1.2 block 3/15 72s
+    silu_d50_b8_k1.2 block 6/15 155s
+    silu_d50_b8_k1.2 block 9/15 244s
+    silu_d50_b8_k1.2 block 12/15 334s
+    silu_d50_b8_k1.2 block 15/15 412s
+silu_d50_b8_k1.2 seed=2 done wall=412s chain-steps=2.66e+10 B=173 total=1543s
+    softplus_d50_b8_k1.2 block 1/15 29s
+    softplus_d50_b8_k1.2 block 3/15 89s

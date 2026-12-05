@@ -1,0 +1,7 @@
+    softplus_d50_b8_k2.0 block 1/15 34s
+    softplus_d50_b8_k2.0 block 3/15 100s
+    softplus_d50_b8_k2.0 block 6/15 179s
+    softplus_d50_b8_k2.0 block 9/15 245s
+    softplus_d50_b8_k2.0 block 12/15 310s
+    softplus_d50_b8_k2.0 block 15/15 384s
+softplus_d50_b8_k2.0 seed=2 done wall=384s chain-steps=2.87e+10 complete=True

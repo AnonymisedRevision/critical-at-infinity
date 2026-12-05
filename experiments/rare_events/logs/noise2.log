@@ -1,0 +1,38 @@
+d10_b4 k=1.2 relu      th=1.200 fit2=1.216+-0.011 deep=1.256+-0.039 steps=2.6e+10 [0s]
+d10_b4 k=1.2 gelu      th=1.200 fit2=1.206+-0.012 deep=1.311+-0.058 steps=2.6e+10 [0s]
+  [silu d=10 b=4 eta=0.614914 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 68.8s (2.48e+08/s)
+d10_b4 k=1.2 silu      th=1.200 fit2=1.203+-0.021 deep=1.206+-0.057 steps=1.2e+10 [71s]
+  [softplus d=10 b=4 eta=0.614914 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 72.6s (2.35e+08/s)
+d10_b4 k=1.2 softplus  th=1.200 fit2=1.212+-0.018 deep=1.167+-0.048 steps=1.2e+10 [145s]
+  [leaky0.5 d=10 b=4 eta=0.614914 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 65.5s (2.60e+08/s)
+d10_b4 k=1.2 leaky0.5  th=3.137 fit2=3.174+-0.027 deep=3.211+-0.060 steps=1.2e+10 [213s]
+  [relu d=10 b=4 eta=0.592593 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 65.9s (2.59e+08/s)
+d10_b4 k=2.0 relu      th=2.000 fit2=1.984+-0.032 deep=1.995+-0.072 steps=1.2e+10 [281s]
+  [gelu d=10 b=4 eta=0.592593 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 71.9s (2.37e+08/s)
+d10_b4 k=2.0 gelu      th=2.000 fit2=2.017+-0.018 deep=2.081+-0.066 steps=1.2e+10 [354s]
+  [silu d=10 b=4 eta=0.592593 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 75.1s (2.27e+08/s)
+d10_b4 k=2.0 silu      th=2.000 fit2=1.990+-0.021 deep=1.922+-0.061 steps=1.2e+10 [430s]
+  [softplus d=10 b=4 eta=0.592593 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 79.3s (2.15e+08/s)
+d10_b4 k=2.0 softplus  th=2.000 fit2=1.990+-0.022 deep=2.068+-0.068 steps=1.2e+10 [510s]
+  [leaky0.5 d=10 b=4 eta=0.592593 lam=0 noise] N=262144 steps=45000 1.18e+10 chain-steps in 80.2s (2.12e+08/s)
+d10_b4 k=2.0 leaky0.5  th=3.717 fit2=3.707+-0.037 deep=3.691+-0.093 steps=1.2e+10 [592s]
+  [relu d=50 b=8 eta=0.289301 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 141.0s (9.76e+07/s)
+d50_b8 k=1.2 relu      th=1.200 fit2=1.224+-0.112 deep=1.128+-0.294 steps=1.0e+10 [735s]
+  [gelu d=50 b=8 eta=0.289301 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 163.5s (8.42e+07/s)
+d50_b8 k=1.2 gelu      th=1.200 fit2=1.268+-0.067 deep=1.391+-0.191 steps=1.0e+10 [900s]
+  [silu d=50 b=8 eta=0.289301 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 134.9s (1.02e+08/s)
+d50_b8 k=1.2 silu      th=1.200 fit2=1.161+-0.111 deep=1.085+-0.150 steps=1.0e+10 [1037s]
+  [softplus d=50 b=8 eta=0.289301 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 138.7s (9.92e+07/s)
+d50_b8 k=1.2 softplus  th=1.200 fit2=1.273+-0.098 deep=1.490+-0.256 steps=1.0e+10 [1178s]
+  [leaky0.5 d=50 b=8 eta=0.289301 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 120.5s (1.14e+08/s)
+d50_b8 k=1.2 leaky0.5  th=15.151 fit2=17.523+-0.199 deep=nan+-nan steps=1.0e+10 [1303s]
+  [relu d=50 b=8 eta=0.288288 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 122.1s (1.13e+08/s)
+d50_b8 k=2.0 relu      th=2.000 fit2=2.097+-0.065 deep=2.275+-0.432 steps=1.0e+10 [1426s]
+  [gelu d=50 b=8 eta=0.288288 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 133.6s (1.03e+08/s)
+d50_b8 k=2.0 gelu      th=2.000 fit2=1.815+-0.122 deep=1.884+-0.409 steps=1.0e+10 [1560s]
+  [silu d=50 b=8 eta=0.288288 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 127.3s (1.08e+08/s)
+d50_b8 k=2.0 silu      th=2.000 fit2=1.973+-0.132 deep=2.044+-0.328 steps=1.0e+10 [1688s]
+  [softplus d=50 b=8 eta=0.288288 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 151.7s (9.07e+07/s)
+d50_b8 k=2.0 softplus  th=2.000 fit2=1.767+-0.101 deep=1.634+-0.341 steps=1.0e+10 [1840s]
+  [leaky0.5 d=50 b=8 eta=0.288288 lam=0 noise] N=65536 steps=160000 1.05e+10 chain-steps in 152.7s (9.01e+07/s)
+d50_b8 k=2.0 leaky0.5  th=15.472 fit2=16.850+-0.357 deep=nan+-nan steps=1.0e+10 [1996s]

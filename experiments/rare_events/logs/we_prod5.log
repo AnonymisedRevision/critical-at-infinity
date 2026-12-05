@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "experiments\rare_events\run_we_all.py", line 12, in <module>
+    import wesim as w
+  File "experiments\rare_events\wesim.py", line 36, in <module>
+    import gpusim as gs
+  File "experiments\gaussian\gpusim.py", line 25, in <module>
+    from cudart import compile_kernels
+  File "experiments\gaussian\cudart.py", line 25, in <module>
+    torch.zeros(1, device="cuda")  # make sure torch's primary context exists and is current
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

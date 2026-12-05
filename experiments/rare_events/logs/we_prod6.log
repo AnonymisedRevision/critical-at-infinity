@@ -1,0 +1,23 @@
+    gelu_d50_b8_k2.0 block 1/15 29s
+    gelu_d50_b8_k2.0 block 3/15 86s
+    gelu_d50_b8_k2.0 block 6/15 183s
+    gelu_d50_b8_k2.0 block 9/15 292s
+    gelu_d50_b8_k2.0 block 12/15 400s
+    gelu_d50_b8_k2.0 block 15/15 499s
+gelu_d50_b8_k2.0 seed=1 done wall=499s chain-steps=5.31e+10 B=173 total=500s
+    silu_d50_b8_k2.0 block 1/15 30s
+    silu_d50_b8_k2.0 block 3/15 90s
+    silu_d50_b8_k2.0 block 6/15 179s
+    silu_d50_b8_k2.0 block 9/15 273s
+    silu_d50_b8_k2.0 block 12/15 367s
+    silu_d50_b8_k2.0 block 15/15 460s
+silu_d50_b8_k2.0 seed=1 done wall=460s chain-steps=5.31e+10 B=173 total=961s
+    leaky0.5_d50_b8_k2.0 block 1/14 8s
+    leaky0.5_d50_b8_k2.0 block 2/14 14s
+    leaky0.5_d50_b8_k2.0 block 4/14 25s
+    leaky0.5_d50_b8_k2.0 block 6/14 39s
+    leaky0.5_d50_b8_k2.0 block 8/14 59s
+    leaky0.5_d50_b8_k2.0 block 10/14 80s
+    leaky0.5_d50_b8_k2.0 block 12/14 100s
+    leaky0.5_d50_b8_k2.0 block 14/14 121s
+leaky0.5_d50_b8_k2.0 seed=1 done wall=121s chain-steps=1.45e+10 B=168 total=1082s

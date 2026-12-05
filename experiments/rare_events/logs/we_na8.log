@@ -1,0 +1,23 @@
+    softplus_d50_b8_k1.2_na8 block 1/15 83s
+    softplus_d50_b8_k1.2_na8 block 3/15 249s
+    softplus_d50_b8_k1.2_na8 block 6/15 464s
+Traceback (most recent call last):
+  File "experiments\rare_events\run_we_all.py", line 94, in <module>
+    r = run_case(name, seed)
+  File "experiments\rare_events\run_we_all.py", line 66, in run_case
+    r = w.run_we(ch, edges, M=c["M"], R_=R_use, na=c.get("na", 1), tau=c["tau"], burn=c["burn"], steps=c["steps"], nblk=10,
+                 seed=1000 * seed + (sum(map(ord, name)) % 997), u0=c["u0"], label=name)
+  File "experiments\rare_events\wesim.py", line 326, in run_we
+    ens.iterate(it, tau)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "experiments\rare_events\wesim.py", line 307, in iterate
+    torch.cuda.synchronize()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<home>\AppData\Roaming\Python\Python313\site-packages\torch\cuda\__init__.py", line 1040, in synchronize
+    return torch._C._cuda_synchronize()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: CUDA error: unknown error
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
