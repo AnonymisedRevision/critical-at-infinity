@@ -1,0 +1,15 @@
+[done] c2 {'act': 'identity', 'd': 1, 'eta': 1.0, 'lam': 0.0, 'c3': True, 'seed': 1000, 'burn': 3000} in 99s
+[done] c4 {'act': 'identity', 'eta': 1.0, 'seed': 5000} in 113s
+[done] c2 {'act': 'relu', 'd': 1, 'eta': 1.0, 'lam': 0.0, 'c3': True, 'seed': 1017, 'burn': 3000} in 120s
+[done] c2 {'act': 'leaky0.5', 'd': 1, 'eta': 1.0, 'lam': 0.0, 'seed': 1051, 'burn': 3000} in 134s
+[done] c2 {'act': 'gelu', 'd': 1, 'eta': 1.0, 'lam': 0.0, 'c3': True, 'seed': 1034, 'burn': 3000} in 307s
+[done] c2 {'act': 'identity', 'd': 1, 'eta': 0.8, 'lam': 0.0, 'seed': 1068, 'burn': 3000} in 107s
+[done] c2 {'act': 'relu', 'd': 1, 'eta': 0.8, 'lam': 0.0, 'seed': 1085, 'burn': 3000} in 122s
+[done] c1 {} in 14s
+[done] c2 {'act': 'identity', 'd': 1, 'eta': 1.0, 'lam': 0.2, 'seed': 1102, 'burn': 3000} in 110s
+[done] c4 {'act': 'relu', 'eta': 1.0, 'seed': 5031} in 605s
+[done] c4 {'act': 'relu', 'eta': 0.8, 'seed': 5093} in 900s
+[done] c4 {'act': 'identity', 'eta': 0.8, 'seed': 5062} in 902s
+[done] c2 {'act': 'identity', 'd': 10, 'eta': 0.17, 'lam': 0.0, 'eta_requested': 0.15, 'seed': 1119, 'burn': 20000} in 1776s
+[done] c2 {'act': 'relu', 'd': 10, 'eta': 0.17, 'lam': 0.0, 'eta_requested': 0.25, 'seed': 1136, 'burn': 20000} in 1803s
+wrote results_c.json total 1804s
